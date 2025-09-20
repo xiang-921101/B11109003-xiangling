@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>烹飪大賽 - 牛排挑戰</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 遊戲介紹視窗 -->
+  <div id="introModal" class="modal">
+    <div class="modal-content">
+      <h2>烹飪大賽！</h2>
+      <p>您是一位有名廚師，今天參加「烹飪大賽 - 牛排挑戰」！<br>
+         任務是煎出符合評審口味的完美牛排。<br>
+         請精準控制煎牛排的時間，呈現出最美味的牛排吧！</p>
+      <button id="closeIntro">我準備好了！</button>
+    </div>
+  </div>
+
+  <h1>烹飪大賽 - 牛排挑戰</h1>
+  <div id="game">
+    <p>目標時間：<span id="targetTime">0.00</span> 秒</p>
+    <p>目前時間：<span id="timer">0.00</span> 秒</p>
+    <div class="buttons">
+      <button id="startBtn">開始煎牛排</button>
+      <button id="stopBtn" disabled>停止上桌</button>
+    </div>
+    <p id="result"></p>
+    <div id="steakArea">
+      <div id="steak"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
